@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: svu-events-site
+    env: docker
+    plan: free
+    autoDeploy: true

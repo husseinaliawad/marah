@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دليل فعاليات الجامعة الافتراضية | تفاصيل الفعالية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="event-details">
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <i class="ri-graduation-cap-fill"></i>
+        دليل فعاليات SVU
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="فتح القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link active" href="events.html">كل الفعاليات</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <h1 id="eventTitle">عنوان الفعالية</h1>
+      <p class="mb-0"><span id="eventDate">-</span> | <span id="eventLocation">-</span></p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-8">
+            <article class="event-card">
+              <img id="eventCover" class="event-cover" src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=1400&q=80" alt="صورة الفعالية">
+              <div class="event-body">
+                <span class="event-tag tag-webinar" id="eventCategory">-</span>
+                <h2 class="h4 mt-3">وصف الفعالية</h2>
+                <p id="eventDescription" class="text-secondary mb-0"></p>
+              </div>
+            </article>
+
+            <div class="row g-3 mt-1 gallery-grid" id="eventGallery">
+              <div class="col-md-4"><img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80" alt="صورة من الفعالية"></div>
+              <div class="col-md-4"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="صورة من الفعالية"></div>
+              <div class="col-md-4"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="صورة من الفعالية"></div>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="map-card p-3 mb-3">
+              <h3 class="h6 mb-3">الموقع (خريطة ثابتة)</h3>
+              <img id="eventMap" class="map-static" src="https://images.unsplash.com/photo-1435575653489-b0873ec954e2?auto=format&fit=crop&w=1200&q=80" alt="خريطة الموقع">
+            </div>
+            <div class="contact-box">
+              <h3 class="h6 mb-3">إجراءات سريعة</h3>
+              <div class="d-grid gap-2">
+                <button id="addToCalendarBtn" type="button" class="btn btn-main"><i class="ri-calendar-check-line ms-1"></i> أضف للتقويم</button>
+                <button id="shareEventBtn" type="button" class="btn btn-outline-secondary"><i class="ri-share-line ms-1"></i> شارك الفعالية</button>
+                <a class="btn btn-outline-primary" href="events.html"><i class="ri-arrow-right-line ms-1"></i> العودة لكل الفعاليات</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">فعاليات ذات صلة</div>
+          <h2>قد تهمك أيضاً</h2>
+        </div>
+        <div class="row g-4" id="relatedEvents">
+          <div class="col-md-4">
+            <a class="event-card d-block text-dark" href="event.html?id=bootstrap-lab">
+              <img class="event-cover" src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1200&q=80" alt="ورشة">
+              <div class="event-body">
+                <h4 class="h6 mb-0">مختبر بناء واجهات سريعة بـ Bootstrap</h4>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <div>
+        <p class="mb-0">© 2026 دليل فعاليات الجامعة الافتراضية السورية</p>
+        <small>events@svuonline.org</small>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="فيسبوك"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="#" aria-label="إنستغرام"><i class="ri-instagram-line"></i></a>
+        <a href="#" aria-label="لينكدإن"><i class="ri-linkedin-box-fill"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" aria-label="الرجوع للأعلى">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+﻿<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دليل فعاليات الجامعة الافتراضية | اتصل بنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top site-navbar">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+        <i class="ri-graduation-cap-fill"></i>
+        دليل فعاليات SVU
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="فتح القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="events.html">كل الفعاليات</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">عن الدليل</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <h1>اتصل بنا</h1>
+      <p class="mb-0">أرسل استفسارك أو ملاحظتك، وسيتم الرد عليك في أقرب وقت ممكن.</p>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-lg-7">
+            <div class="contact-box">
+              <div id="formAlert" class="mb-3"></div>
+              <form id="contactForm" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="fullName" class="form-label">الاسم</label>
+                    <input type="text" id="fullName" class="form-control" required minlength="3" placeholder="الاسم الكامل">
+                    <div class="invalid-feedback">الاسم مطلوب (3 أحرف على الأقل).</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="email" class="form-label">البريد الإلكتروني</label>
+                    <input type="email" id="email" class="form-control" required placeholder="name@example.com">
+                    <div class="invalid-feedback">أدخل بريدًا إلكترونيًا صحيحًا.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="topic" class="form-label">نوع الرسالة</label>
+                    <select id="topic" class="form-select" required>
+                      <option value="" selected disabled>اختر النوع</option>
+                      <option value="استفسار">استفسار</option>
+                      <option value="اقتراح">اقتراح</option>
+                      <option value="شكوى">شكوى</option>
+                    </select>
+                    <div class="invalid-feedback">يرجى اختيار نوع الرسالة.</div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="phone" class="form-label">رقم الهاتف (اختياري)</label>
+                    <input type="tel" id="phone" class="form-control" placeholder="09xxxxxxxx">
+                  </div>
+
+                  <div class="col-12">
+                    <label for="message" class="form-label">الرسالة</label>
+                    <textarea id="message" class="form-control" rows="5" required placeholder="اكتب رسالتك هنا..."></textarea>
+                    <div class="invalid-feedback">الرسالة يجب أن تكون 15 حرفاً على الأقل.</div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="agree" required>
+                      <label class="form-check-label" for="agree">أوافق على استخدام بياناتي للرد على الرسالة.</label>
+                      <div class="invalid-feedback">الموافقة مطلوبة قبل الإرسال.</div>
+                    </div>
+                  </div>
+
+                  <div class="col-12 d-flex flex-wrap gap-2">
+                    <button class="btn btn-main" type="submit"><i class="ri-send-plane-fill ms-1"></i> إرسال</button>
+                    <button class="btn btn-outline-secondary" type="reset">إعادة تعيين</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="contact-info">
+              <h3 class="h5 mb-3">معلومات تواصل بديلة</h3>
+              <ul class="list-unstyled mb-0">
+                <li><i class="ri-mail-line"></i> t_balkhatib@svuonline.org</li>
+                <li><i class="ri-phone-line"></i> 011-123-4567</li>
+                <li><i class="ri-map-pin-line"></i> دمشق - الجامعة الافتراضية السورية</li>
+                <li><i class="ri-time-line"></i> الأحد - الخميس | 09:00 - 16:00</li>
+              </ul>
+              <hr>
+              <p class="mb-1"><strong>ملاحظات التسليم:</strong></p>
+              <p class="mb-0 text-secondary">أرسل بريدًا يتضمن أسماء الفريق + IDs + رابط الاستضافة قبل التاريخ المحدد في التكليف.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <div>
+        <p class="mb-0">© 2026 دليل فعاليات الجامعة الافتراضية السورية</p>
+        <small>events@svuonline.org</small>
+      </div>
+      <div class="social-links">
+        <a href="#" aria-label="فيسبوك"><i class="ri-facebook-circle-fill"></i></a>
+        <a href="#" aria-label="إنستغرام"><i class="ri-instagram-line"></i></a>
+        <a href="#" aria-label="لينكدإن"><i class="ri-linkedin-box-fill"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="backToTop" type="button" aria-label="الرجوع للأعلى">
+    <i class="ri-arrow-up-line"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
